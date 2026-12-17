@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Gerados pelo PyInstaller (o .exe vai nas Releases do GitHub)
+build/
+dist/
+*.exe
+
+# Páginas extraídas e quadrinhos: nunca vão para o repositório
+/cache/
+*.cbr
+*.cbz
+*.cb7
+*.pdf
+*.rar
+*.zip
+*.7z
+
+# Arquivos só desta máquina
+/versao_antiga/
+/*.png
+.claude/

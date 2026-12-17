@@ -1,0 +1,2 @@
+Pillow>=11.3
+pypdfium2>=4.30
